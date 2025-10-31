@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ejercicio 4">
+  <meta name="keywords" content="Coleccion, Datos, Alumnos, Busqueda">
+  <meta name="author" content="Adael Chima">
+  <title>ejercicio#4</title>
+  <link rel="stylesheet" href="../css/estilos2.css">
+  <script src="../js/ejercicio4.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Módulo de Gestión de Alumnos</h1>
+
+    <h3>Incorporar Nuevo Miembro</h3>
+    <input type="text" id="inputNombre" placeholder="Nombre completo">
+    <input type="number" id="inputEdad" placeholder="Edad en años">
+    <input type="text" id="inputCodigo" placeholder="Código Único de Registro">
+    <button onclick="registrarNuevoAlumno()">Añadir Miembro</button>
+
+    <h3>Localizar Miembro</h3>
+    <input type="text" id="inputBuscarCodigo" placeholder="Código de Registro a buscar">
+    <button onclick="localizarAlumnoPorCodigo()">Localizar</button>
+
+    <p id="outputMensaje"></p>
+  </div>
+</body>
+</html>

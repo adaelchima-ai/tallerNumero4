@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ejercicio 1">
+  <meta name="keywords" content="web, estructura, marcado, desarrollo">
+  <meta name="author" content="Adael Chima">
+  <title>ejercicio#1</title>
+  <script src="../js/ejercicio1.js"></script>
+</head>
+<body>
+
+  <script>
+    
+    var tituloPrincipal = dibujarConTextoEnContenedor("h1", "HTML: Lenguaje de Contenido"); 
+
+    
+    var parrafoUno = generarEstructura("p");
+    var resaltadoUno = generarEstructura("strong");
+    aplicarEtiquetaTexto("HTML", resaltadoUno);
+    parrafoUno.append("El ", resaltadoUno, " (HyperText Markup Language) es el lenguaje estándar para la creación de páginas web. Su función principal es estructurar y dar formato al contenido, permitiendo que los navegadores lo interpreten correctamente.");
+    adjuntarACuerpo(parrafoUno);
+
+    var subTituloUno = dibujarConTextoEnContenedor("h2", "No es un lenguaje de programación");
+
+    var parrafoDos = generarEstructura("p");
+    parrafoDos.append("A menudo, los estudiantes confunden HTML con un lenguaje de programación. Sin embargo, HTML ");
+    var resaltadoDos = generarEstructura("strong");
+    aplicarEtiquetaTexto("no permite ejecutar lógica", resaltadoDos);
+    parrafoDos.append(resaltadoDos, ", es decir, no puede realizar cálculos ni tomar decisiones. Su objetivo es describir el contenido y cómo este se organiza en una página web.");
+    adjuntarACuerpo(parrafoDos);
+
+    var subTituloDos = dibujarConTextoEnContenedor("h3", "El concepto de marcado");
+
+    var parrafoTres = generarEstructura("p");
+    parrafoTres.append("HTML funciona mediante ");
+    var resaltadoTres = generarEstructura("strong");
+    aplicarEtiquetaTexto("etiquetas", resaltadoTres);
+    parrafoTres.append(resaltadoTres, " o tags que rodean el contenido y le otorgan significado. Por ejemplo, la etiqueta <p> indica que el texto es un párrafo, mientras que <h1> indica un encabezado principal.");
+    adjuntarACuerpo(parrafoTres);
+
+    var subTituloTres = dibujarConTextoEnContenedor("h4", "Estructura básica");
+
+    var parrafoCuatro = generarEstructura("p");
+    parrafoCuatro.append("Una página HTML comienza con la declaración <!DOCTYPE html>, seguida por las secciones <");
+    var resaltadoCuatroA = generarEstructura("strong");
+    aplicarEtiquetaTexto("head", resaltadoCuatroA);
+    parrafoCuatro.append(resaltadoCuatroA, "> y <");
+    var resaltadoCuatroB = generarEstructura("strong");
+    aplicarEtiquetaTexto("body", resaltadoCuatroB);
+    parrafoCuatro.append(resaltadoCuatroB, ">. En el head se definen los metadatos, mientras que en el body se coloca el contenido visible.");
+    adjuntarACuerpo(parrafoCuatro);
+
+    var subTituloCuatro = dibujarConTextoEnContenedor("h5", "El rol del HTML en la web");
+
+    var parrafoCinco = generarEstructura("p");
+    parrafoCinco.append("En la estructura web, HTML es el esqueleto. Luego se complementa con ");
+    var resaltadoCincoA = generarEstructura("strong");
+    aplicarEtiquetaTexto("CSS", resaltadoCincoA);
+    parrafoCinco.append(resaltadoCincoA, " para estilos y ");
+    var resaltadoCincoB = generarEstructura("strong");
+    aplicarEtiquetaTexto("JavaScript", resaltadoCincoB);
+    parrafoCinco.append(resaltadoCincoB, " para la lógica e interactividad.");
+    adjuntarACuerpo(parrafoCinco);
+
+    var subTituloCinco = dibujarConTextoEnContenedor("h6", "Conclusiones");
+
+    var parrafoSeis = generarEstructura("p");
+    parrafoSeis.append("Aprender HTML es fundamental para cualquier estudiante de desarrollo web, Recordemos: ");
+    var resaltadoSeis = generarEstructura("strong");
+    aplicarEtiquetaTexto("HTML no es programación", resaltadoSeis);
+    parrafoSeis.append(resaltadoSeis, ", sino un lenguaje de marcado que define la estructura del contenido en la web.");
+    adjuntarACuerpo(parrafoSeis);
+
+    var linkPrincipal = generarEstructura("a");
+    aplicarEtiquetaTexto("Volver a la página principal", linkPrincipal);
+    linkPrincipal.href = "../index.html";
+
+    adjuntarACuerpo(linkPrincipal);
+  </script>
+
+</body>
+</html>

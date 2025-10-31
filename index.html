@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ejercicio 2">
+    <meta name="keywords" content="paginaPrincipal, enlaces, ejercicios, html  ">
+    <meta name="author" content="Adael Chima">
+    <title>Ejercicio #2</title>
+    <script src="js/ejercicio2.js"></script>
+</head>
+<body>
+
+    <script>
+        var encabezado = crearTag("h1");
+        ponerTextoAElemento("Guía Definitiva: HTML", encabezado);
+        agregarAlBody(encabezado);
+
+        var parrafo = crearTagConTexto("p", "Seleccione un ejercicio para practicar las etiquetas solicitadas en clase.");
+        agregarAlBody(parrafo);
+
+        var subtitulo = crearTagConTexto("h3", "Ejercicios");
+        agregarAlBody(subtitulo);
+
+        var lista = crearTag("ul");
+        lista.style.textAlign = 'left';
+        lista.style.paddingLeft = '1.25rem';
+        lista.style.listStylePosition = 'outside';
+        lista.style.marginLeft = '0';
+
+        var item1 = crearTag("li");
+        var link1 = crearTag("a");
+        link1.href = "html/ejercicio1.html";
+        link1.innerText = "Ejercicio #1";
+        link1.target = "_blank";
+        item1.appendChild(link1);
+        lista.appendChild(item1);
+
+        var item3 = crearTag("li");
+        var link3 = crearTag("a");
+        link3.href = "html/ejercicio3.html";
+        link3.innerText = "Ejercicio #3";
+        link3.target = "_blank";
+        item3.appendChild(link3);
+        lista.appendChild(item3);
+
+        var item4 = crearTag("li");
+        var link4 = crearTag("a");
+        link4.href = "html/ejercicio4.html";
+        link4.innerText = "Ejercicio #4";
+        link4.target = "_blank";
+        item4.appendChild(link4);
+        lista.appendChild(item4);
+
+        agregarAlBody(lista);
+
+        var parrafoFinal = crearTag("p");
+        parrafoFinal.append("H1–H6, varios <p>, ");
+        var etiquetaNegrita = crearTag("strong");
+        ponerTextoAElemento("<strong>", etiquetaNegrita);
+        parrafoFinal.append(etiquetaNegrita, ", <em>. Tema: HTML como lenguaje de marcado (no programación).");
+        agregarAlBody(parrafoFinal);
+    </script>
+</body>
+</html>
